@@ -1,0 +1,48 @@
+run_name: full
+description: Full 3x3 time x price grid plus summary-only ablation (10 replicates)
+seed: 20261213
+budget_mode: wall
+games:
+  - spleef
+  - chess
+learners:
+  - sfp
+  - sa
+  - ga
+  - sgd
+  - mc
+  - mh
+  - cem
+  - mab
+conditions:
+  - {name: tight_cheap, budget_seconds: 1.0, price_multiplier: 0.2, allow_tiers: [batch_summary, game_summaries, action_summaries, full_trajectories]}
+  - {name: tight_standard, budget_seconds: 1.0, price_multiplier: 1.0, allow_tiers: [batch_summary, game_summaries, action_summaries, full_trajectories]}
+  - {name: tight_expensive, budget_seconds: 1.0, price_multiplier: 5.0, allow_tiers: [batch_summary, game_summaries, action_summaries, full_trajectories]}
+  - {name: standard_cheap, budget_seconds: 5.0, price_multiplier: 0.2, allow_tiers: [batch_summary, game_summaries, action_summaries, full_trajectories]}
+  - {name: standard_standard, budget_seconds: 5.0, price_multiplier: 1.0, allow_tiers: [batch_summary, game_summaries, action_summaries, full_trajectories]}
+  - {name: standard_expensive, budget_seconds: 5.0, price_multiplier: 5.0, allow_tiers: [batch_summary, game_summaries, action_summaries, full_trajectories]}
+  - {name: relaxed_cheap, budget_seconds: 30.0, price_multiplier: 0.2, allow_tiers: [batch_summary, game_summaries, action_summaries, full_trajectories]}
+  - {name: relaxed_standard, budget_seconds: 30.0, price_multiplier: 1.0, allow_tiers: [batch_summary, game_summaries, action_summaries, full_trajectories]}
+  - {name: relaxed_expensive, budget_seconds: 30.0, price_multiplier: 5.0, allow_tiers: [batch_summary, game_summaries, action_summaries, full_trajectories]}
+  - {name: summary_only, budget_seconds: 5.0, price_multiplier: 1.0, allow_tiers: [batch_summary]}
+protocol:
+  phases: 5
+  batch_games: 1000
+  eval_games: 200
+  replicates: 10
+  max_move_ms: 50
+  hard_timeout_grace_s: 2.0
+  oracle_rollout: false
+spleef:
+  size: 11
+  max_plies: 150
+  layout: solid_11
+  opponent_depth: 2
+chess:
+  max_plies: 160
+  opponent_nodes: 15
+data_market:
+  batch_summary: {base_s: 0.02, per_game_s: 0.0}
+  game_summaries: {base_s: 0.05, per_game_s: 0.0001}
+  action_summaries: {base_s: 0.08, per_game_s: 0.0003}
+  full_trajectories: {base_s: 0.05, per_game_s: 0.004}

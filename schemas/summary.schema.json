@@ -1,0 +1,43 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "SummaryRecord",
+  "type": "object",
+  "required": [
+    "schema_version",
+    "run_id",
+    "game",
+    "condition",
+    "learner",
+    "phase",
+    "n_replicates",
+    "n_eval_games",
+    "mean_score",
+    "win_rate",
+    "draw_rate",
+    "loss_rate",
+    "uncertainty_type",
+    "ci_low",
+    "ci_high",
+    "baseline_score",
+    "improvement"
+  ],
+  "properties": {
+    "schema_version": {"type": "integer", "const": 1},
+    "run_id": {"type": "string"},
+    "game": {"type": "string"},
+    "condition": {"type": "string"},
+    "learner": {"type": "string"},
+    "phase": {"type": "integer", "minimum": 0},
+    "n_replicates": {"type": "integer", "minimum": 1},
+    "n_eval_games": {"type": "integer", "minimum": 1},
+    "mean_score": {"type": "number", "minimum": 0.0, "maximum": 1.0},
+    "win_rate": {"type": "number", "minimum": 0.0, "maximum": 1.0},
+    "draw_rate": {"type": "number", "minimum": 0.0, "maximum": 1.0},
+    "loss_rate": {"type": "number", "minimum": 0.0, "maximum": 1.0},
+    "uncertainty_type": {"type": "string"},
+    "ci_low": {"type": "number"},
+    "ci_high": {"type": "number"},
+    "baseline_score": {"type": "number"},
+    "improvement": {"type": "number"}
+  }
+}

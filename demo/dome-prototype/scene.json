@@ -1,0 +1,633 @@
+{
+  "seed": 730010,
+  "practice": {
+    "seed": 7372488761135179740,
+    "config": {
+      "size": 7,
+      "max_ticks": 40,
+      "snowball_cap": 2,
+      "snowball_min_range": 2,
+      "snowball_max_range": 4,
+      "layout": "channels",
+      "cutoff_connectivity": true
+    },
+    "policies": [
+      "pressure",
+      "cutoff"
+    ],
+    "start": {
+      "solid": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          2
+        ],
+        [
+          0,
+          3
+        ],
+        [
+          0,
+          4
+        ],
+        [
+          0,
+          5
+        ],
+        [
+          0,
+          6
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          1,
+          4
+        ],
+        [
+          1,
+          5
+        ],
+        [
+          1,
+          6
+        ],
+        [
+          2,
+          2
+        ],
+        [
+          2,
+          4
+        ],
+        [
+          3,
+          0
+        ],
+        [
+          3,
+          1
+        ],
+        [
+          3,
+          2
+        ],
+        [
+          3,
+          3
+        ],
+        [
+          3,
+          4
+        ],
+        [
+          3,
+          5
+        ],
+        [
+          3,
+          6
+        ],
+        [
+          4,
+          2
+        ],
+        [
+          4,
+          4
+        ],
+        [
+          5,
+          0
+        ],
+        [
+          5,
+          1
+        ],
+        [
+          5,
+          2
+        ],
+        [
+          5,
+          3
+        ],
+        [
+          5,
+          4
+        ],
+        [
+          5,
+          5
+        ],
+        [
+          5,
+          6
+        ],
+        [
+          6,
+          0
+        ],
+        [
+          6,
+          1
+        ],
+        [
+          6,
+          2
+        ],
+        [
+          6,
+          3
+        ],
+        [
+          6,
+          4
+        ],
+        [
+          6,
+          5
+        ],
+        [
+          6,
+          6
+        ]
+      ],
+      "positions": [
+        [
+          1,
+          4
+        ],
+        [
+          5,
+          2
+        ]
+      ],
+      "inventory": [
+        0,
+        0
+      ]
+    },
+    "trace": [
+      {
+        "requested": [
+          {
+            "kind": "move",
+            "target": [
+              2,
+              4
+            ]
+          },
+          {
+            "kind": "move",
+            "target": [
+              4,
+              2
+            ]
+          }
+        ],
+        "applied": [
+          {
+            "kind": "move",
+            "target": [
+              2,
+              4
+            ]
+          },
+          {
+            "kind": "move",
+            "target": [
+              4,
+              2
+            ]
+          }
+        ],
+        "illegal": [
+          false,
+          false
+        ],
+        "removed": [],
+        "collision": false,
+        "positions": [
+          [
+            2,
+            4
+          ],
+          [
+            4,
+            2
+          ]
+        ],
+        "inventory": [
+          0,
+          0
+        ],
+        "alive": [
+          true,
+          true
+        ],
+        "tick": 1
+      },
+      {
+        "requested": [
+          {
+            "kind": "move",
+            "target": [
+              3,
+              4
+            ]
+          },
+          {
+            "kind": "shovel",
+            "target": [
+              3,
+              2
+            ]
+          }
+        ],
+        "applied": [
+          {
+            "kind": "move",
+            "target": [
+              3,
+              4
+            ]
+          },
+          {
+            "kind": "shovel",
+            "target": [
+              3,
+              2
+            ]
+          }
+        ],
+        "illegal": [
+          false,
+          false
+        ],
+        "removed": [
+          [
+            3,
+            2
+          ]
+        ],
+        "collision": false,
+        "positions": [
+          [
+            3,
+            4
+          ],
+          [
+            4,
+            2
+          ]
+        ],
+        "inventory": [
+          0,
+          1
+        ],
+        "alive": [
+          true,
+          true
+        ],
+        "tick": 2
+      },
+      {
+        "requested": [
+          {
+            "kind": "shovel",
+            "target": [
+              2,
+              4
+            ]
+          },
+          {
+            "kind": "throw",
+            "target": [
+              4,
+              4
+            ]
+          }
+        ],
+        "applied": [
+          {
+            "kind": "shovel",
+            "target": [
+              2,
+              4
+            ]
+          },
+          {
+            "kind": "throw",
+            "target": [
+              4,
+              4
+            ]
+          }
+        ],
+        "illegal": [
+          false,
+          false
+        ],
+        "removed": [
+          [
+            2,
+            4
+          ],
+          [
+            4,
+            4
+          ]
+        ],
+        "collision": false,
+        "positions": [
+          [
+            3,
+            4
+          ],
+          [
+            4,
+            2
+          ]
+        ],
+        "inventory": [
+          1,
+          0
+        ],
+        "alive": [
+          true,
+          true
+        ],
+        "tick": 3
+      },
+      {
+        "requested": [
+          {
+            "kind": "throw",
+            "target": [
+              4,
+              2
+            ]
+          },
+          {
+            "kind": "move",
+            "target": [
+              5,
+              2
+            ]
+          }
+        ],
+        "applied": [
+          {
+            "kind": "throw",
+            "target": [
+              4,
+              2
+            ]
+          },
+          {
+            "kind": "move",
+            "target": [
+              5,
+              2
+            ]
+          }
+        ],
+        "illegal": [
+          false,
+          false
+        ],
+        "removed": [
+          [
+            4,
+            2
+          ]
+        ],
+        "collision": false,
+        "positions": [
+          [
+            3,
+            4
+          ],
+          [
+            5,
+            2
+          ]
+        ],
+        "inventory": [
+          0,
+          0
+        ],
+        "alive": [
+          true,
+          true
+        ],
+        "tick": 4
+      },
+      {
+        "requested": [
+          {
+            "kind": "move",
+            "target": [
+              3,
+              3
+            ]
+          },
+          {
+            "kind": "shovel",
+            "target": [
+              5,
+              1
+            ]
+          }
+        ],
+        "applied": [
+          {
+            "kind": "move",
+            "target": [
+              3,
+              3
+            ]
+          },
+          {
+            "kind": "shovel",
+            "target": [
+              5,
+              1
+            ]
+          }
+        ],
+        "illegal": [
+          false,
+          false
+        ],
+        "removed": [
+          [
+            5,
+            1
+          ]
+        ],
+        "collision": false,
+        "positions": [
+          [
+            3,
+            3
+          ],
+          [
+            5,
+            2
+          ]
+        ],
+        "inventory": [
+          0,
+          1
+        ],
+        "alive": [
+          true,
+          true
+        ],
+        "tick": 5
+      },
+      {
+        "requested": [
+          {
+            "kind": "move",
+            "target": [
+              3,
+              4
+            ]
+          },
+          {
+            "kind": "throw",
+            "target": [
+              3,
+              4
+            ]
+          }
+        ],
+        "applied": [
+          {
+            "kind": "move",
+            "target": [
+              3,
+              4
+            ]
+          },
+          {
+            "kind": "throw",
+            "target": [
+              3,
+              4
+            ]
+          }
+        ],
+        "illegal": [
+          false,
+          false
+        ],
+        "removed": [
+          [
+            3,
+            4
+          ]
+        ],
+        "collision": false,
+        "positions": [
+          [
+            3,
+            4
+          ],
+          [
+            5,
+            2
+          ]
+        ],
+        "inventory": [
+          0,
+          0
+        ],
+        "alive": [
+          false,
+          true
+        ],
+        "tick": 6
+      }
+    ],
+    "terminal": "fall",
+    "score_left": -1
+  },
+  "pre_impact_positions": [
+    [
+      3,
+      3
+    ],
+    [
+      5,
+      2
+    ]
+  ],
+  "before": {
+    "belief": [
+      0.08664283392915176,
+      0.47143321416964573,
+      0.4419239519012024
+    ],
+    "choice": [
+      0.09135271618209546,
+      0.4705432364190895,
+      0.4381040473988151
+    ]
+  },
+  "after": {
+    "belief": [
+      0.39109522261943447,
+      0.3142888094464305,
+      0.29461596793413497
+    ],
+    "choice": [
+      0.2093670864826612,
+      0.06744258247998061,
+      0.7231903310373582
+    ]
+  },
+  "random_draw": 0.3127446572888971,
+  "fixed_pick": "Cut-off",
+  "next_tactic": "survival",
+  "misleading_practice": {
+    "seed": 730003,
+    "observed": "Cut-off",
+    "true_opponent_mix": [
+      0.15000000000000002,
+      0.15000000000000002,
+      0.7
+    ],
+    "learned_mix": [
+      0.6385583475089818,
+      0.20040872111276006,
+      0.16103293137825817
+    ],
+    "fixed_expected_score": -0.014700327413689663,
+    "learned_expected_score": -0.24390233825184462
+  }
+}

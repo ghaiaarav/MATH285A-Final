@@ -1,0 +1,42 @@
+run_name: smoke
+description: Fast end-to-end verification slice across both games and all 8 learners
+seed: 20261210
+budget_mode: wall   # wall | work
+games:
+  - spleef
+  - chess
+learners:
+  - sfp
+  - sa
+  - ga
+  - sgd
+  - mc
+  - mh
+  - cem
+  - mab
+conditions:
+  - name: standard_smoke
+    budget_seconds: 1.5
+    price_multiplier: 1.0
+    allow_tiers: [batch_summary, game_summaries, action_summaries, full_trajectories]
+protocol:
+  phases: 2
+  batch_games: 10
+  eval_games: 10
+  replicates: 1
+  max_move_ms: 50
+  hard_timeout_grace_s: 1.5
+  oracle_rollout: false
+spleef:
+  size: 11
+  max_plies: 150
+  layout: solid_11
+  opponent_depth: 2
+chess:
+  max_plies: 160
+  opponent_nodes: 15
+data_market:
+  batch_summary: {base_s: 0.02, per_game_s: 0.0}
+  game_summaries: {base_s: 0.05, per_game_s: 0.0001}
+  action_summaries: {base_s: 0.08, per_game_s: 0.0003}
+  full_trajectories: {base_s: 0.05, per_game_s: 0.004}

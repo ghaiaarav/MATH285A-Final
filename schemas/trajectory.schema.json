@@ -1,0 +1,47 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "TrajectoryRecord",
+  "type": "object",
+  "required": [
+    "schema_version",
+    "run_id",
+    "match_id",
+    "game",
+    "split",
+    "side",
+    "seed",
+    "initial_state",
+    "events",
+    "terminal_reason",
+    "final_state_hash",
+    "terminal_score"
+  ],
+  "properties": {
+    "schema_version": {"type": "integer", "const": 1},
+    "run_id": {"type": "string"},
+    "match_id": {"type": "string"},
+    "game": {"type": "string", "enum": ["spleef", "chess"]},
+    "split": {"type": "string", "enum": ["train", "eval", "exhibition"]},
+    "side": {"type": "integer", "enum": [0, 1]},
+    "seed": {"type": "integer"},
+    "initial_state": {"type": "object"},
+    "events": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["turn", "actor", "action", "state_hash"],
+        "properties": {
+          "turn": {"type": "integer"},
+          "actor": {"type": "integer", "enum": [0, 1]},
+          "action": {"type": "object"},
+          "action_prob": {"type": ["number", "null"]},
+          "delta": {"type": "object"},
+          "state_hash": {"type": "string"}
+        }
+      }
+    },
+    "terminal_reason": {"type": "string"},
+    "final_state_hash": {"type": "string"},
+    "terminal_score": {"type": "number", "enum": [0.0, 0.5, 1.0]}
+  }
+}

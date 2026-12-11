@@ -1,0 +1,33 @@
+[build-system]
+requires = ["setuptools>=63.2"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "battle8"
+version = "0.1.0"
+description = "Battle of the Eight: Stochastic Learning Under Computational and Information Constraints (MATH 285A)"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+    "numpy>=1.26",
+    "scipy>=1.11",
+    "matplotlib>=3.8",
+    "pyyaml>=6.0",
+    "python-chess>=1.999",
+    "pandas>=2.2",
+    "reportlab>=4.0",
+    "jsonschema>=4.20",
+]
+
+[project.optional-dependencies]
+dev = [
+    "pytest>=8.0",
+]
+media = ["Pillow>=10", "imageio-ffmpeg>=0.5"]
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["src"]

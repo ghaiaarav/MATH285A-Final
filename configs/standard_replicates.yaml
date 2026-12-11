@@ -1,0 +1,27 @@
+run_name: standard_replicates
+description: Reduced standard-price comparison of all eight learners in both games
+seed: 20261213
+budget_mode: wall
+games: [spleef, chess]
+learners: [sfp, sa, ga, sgd, mc, mh, cem, mab]
+conditions:
+  - name: standard
+    budget_seconds: 5.0
+    price_multiplier: 1.0
+    allow_tiers: [batch_summary, game_summaries, action_summaries, full_trajectories]
+protocol:
+  phases: 2
+  batch_games: 8
+  eval_games: 8
+  replicates: 3
+  match_workers: 4
+  hard_timeout_grace_s: 2.0
+  oracle_rollout: false
+spleef:
+  size: 11
+  max_plies: 150
+  layout: solid_11
+  opponent_depth: 2
+chess:
+  max_plies: 160
+  opponent_nodes: 35

@@ -1,0 +1,31 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Exhibition",
+  "type": "object",
+  "required": [
+    "schema_version",
+    "run_id",
+    "manifest_hash",
+    "algorithms",
+    "summary_series",
+    "selected_replays",
+    "algorithm_traces",
+    "captions"
+  ],
+  "properties": {
+    "schema_version": {"type": "integer", "const": 1},
+    "run_id": {"type": "string"},
+    "manifest_hash": {"type": "string"},
+    "algorithms": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["id", "name", "abbr", "color", "hex"]
+      }
+    },
+    "summary_series": {"type": "array"},
+    "selected_replays": {"type": "array"},
+    "algorithm_traces": {"type": "object"},
+    "captions": {"type": "object"}
+  }
+}

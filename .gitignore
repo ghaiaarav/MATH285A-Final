@@ -1,0 +1,30 @@
+# Python / build / test caches
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.coverage
+htmlcov/
+build/
+dist/
+tmp/
+
+# Experiment runs, results, and packaged outputs
+/runs/
+/results/
+/output/
+
+# Reports, slides, and unrelated PDFs
+/report/
+/presentation/
+/report.pdf
+/MATH 179 _ Cops and Robbers on Flower Snarks.pdf
+
+# Internal handoffs and agent coordination notes
+/COORDINATION.md
+/*_Handoff.md
+
+# Binary replay archives, renders, and video exports
+*.zip
+*.png
+*.mp4

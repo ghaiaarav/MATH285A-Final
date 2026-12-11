@@ -1,0 +1,33 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "AlgorithmEventRecord",
+  "type": "object",
+  "required": [
+    "schema_version",
+    "run_id",
+    "game",
+    "condition",
+    "learner",
+    "replicate",
+    "phase",
+    "elapsed_s",
+    "charged_s",
+    "event_index",
+    "event_type",
+    "payload"
+  ],
+  "properties": {
+    "schema_version": {"type": "integer", "const": 1},
+    "run_id": {"type": "string"},
+    "game": {"type": "string"},
+    "condition": {"type": "string"},
+    "learner": {"type": "string"},
+    "replicate": {"type": "integer", "minimum": 0},
+    "phase": {"type": "integer", "minimum": 1},
+    "elapsed_s": {"type": "number", "minimum": 0.0},
+    "charged_s": {"type": "number", "minimum": 0.0},
+    "event_index": {"type": "integer", "minimum": 0},
+    "event_type": {"type": "string"},
+    "payload": {"type": "object"}
+  }
+}

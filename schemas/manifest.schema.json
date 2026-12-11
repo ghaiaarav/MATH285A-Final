@@ -1,0 +1,35 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Manifest",
+  "type": "object",
+  "required": [
+    "schema_version",
+    "run_id",
+    "created_utc",
+    "config_hash",
+    "config",
+    "budget_mode",
+    "source_commit",
+    "benchmark_hashes",
+    "baseline_hashes",
+    "hardware",
+    "completed_units",
+    "missing_units"
+  ],
+  "properties": {
+    "schema_version": {"type": "integer", "const": 1},
+    "run_id": {"type": "string"},
+    "created_utc": {"type": "string"},
+    "config_hash": {"type": "string"},
+    "config": {"type": "object"},
+    "budget_mode": {"type": "string", "enum": ["wall", "work"]},
+    "source_commit": {"type": "string"},
+    "benchmark_hashes": {"type": "object"},
+    "baseline_hashes": {"type": "object"},
+    "hardware": {"type": "object"},
+    "completed_units": {"type": "array", "items": {"type": "string"}},
+    "missing_units": {"type": "array", "items": {"type": "string"}},
+    "artifact_hashes": {"type": "object"},
+    "notes": {"type": "string"}
+  }
+}
